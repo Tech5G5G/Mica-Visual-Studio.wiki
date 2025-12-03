@@ -1,0 +1,1 @@
+**Force transparency** is an option available on the **General** page of Mica Visual Studio's settings.
