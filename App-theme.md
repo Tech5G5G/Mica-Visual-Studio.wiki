@@ -1,1 +1,4 @@
-Not to be confused with [Theme](https://github.com/Tech5G5G/Mica-Visual-Studio/wiki/Theme)
+Not to be confused with [Theme](https://github.com/Tech5G5G/Mica-Visual-Studio/wiki/Theme), the app theme option under the **General** page of Mica Visual Studio's settings that controls the theme (see [Theme](https://github.com/Tech5G5G/Mica-Visual-Studio/wiki/Theme)) used with the undocumented [SetPreferredAppMode](https://gist.github.com/rounk-ctrl/b04e5622e30e0d62956870d5c22b7017) function in [uxtheme.dll](https://learn.microsoft.com/en-us/windows/win32/api/uxtheme/). Most notably, it changes the theme of the system menu of all Visual Studio windows.
+
+<img height="147" alt="System menu (light)" src="https://github.com/user-attachments/assets/a123811f-c16e-4d79-83e9-e59ffeb3bd88" />
+<img height="147" alt="System menu (dark)" src="https://github.com/user-attachments/assets/c64c4086-d92b-4ed0-8ed1-743db086cc6c" />
