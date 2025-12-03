@@ -1,6 +1,6 @@
 ### Welcome to the Mica Visual Studio wiki!
 
-Here you can read and learn about Mica Visual Studio, and how to report issues.
+Here you can read and learn about Mica Visual Studio.
 
 **Getting started**
 * [Main vs Tool vs Dialog windows](https://github.com/Tech5G5G/Mica-Visual-Studio/wiki/Main-vs-Tool-vs-Dialog-windows)
@@ -12,5 +12,3 @@ Here you can read and learn about Mica Visual Studio, and how to report issues.
 * [Theme](https://github.com/Tech5G5G/Mica-Visual-Studio/wiki/Theme)
 * [App theme](https://github.com/Tech5G5G/Mica-Visual-Studio/wiki/App-theme)
 * [Force transparency & Layered windows](https://github.com/Tech5G5G/Mica-Visual-Studio/wiki/Force-transparency-&-Layered-windows)
-
-**Issues**
