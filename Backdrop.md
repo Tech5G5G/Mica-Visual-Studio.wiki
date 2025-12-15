@@ -1,4 +1,4 @@
-Mica Visual Studio (as mentioned in the read me) provides four materials to apply as a window backdrop:
+In order to set your backdrop, it is recommended to use the **Tools > Backdrop** submenu. Mica Visual Studio (as mentioned in the read me) provides four materials to apply as a window backdrop:
 
 ### Mica
 Mica is a material in Windows that blurs the wallpaper of the desktop while adjusting the position to give a sort of parallax effect. This is the default material used in Mica Visual Studio and in Windows 11.
