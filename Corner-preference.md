@@ -7,4 +7,4 @@ The round corner preference refers to the default corner radii of most windows i
 The small round corner preference refers to a radius of 4 device-independent pixels. It is rarely used and removes the shadow of any window using it.
 
 ### Square
-The square corner preference refers to a radius of 0 pixels; that is, no curved corners. This is the default corner preference used in Windows 10, as the other corner preferences didn't exist back then.
+The square corner preference refers to a radius of 0 pixels; that is, no curved corners. This is the default corner preference used in Windows 10, as there were no other corner preferences back then.
