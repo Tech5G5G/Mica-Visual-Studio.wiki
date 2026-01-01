@@ -8,3 +8,4 @@
 * [Theme](https://github.com/Tech5G5G/Mica-Visual-Studio/wiki/Theme)
 * [App theme](https://github.com/Tech5G5G/Mica-Visual-Studio/wiki/App-theme)
 * [Force transparency & Layered windows](https://github.com/Tech5G5G/Mica-Visual-Studio/wiki/Force-transparency-&-Layered-windows)
+* [Acrylic menus](https://github.com/Tech5G5G/Mica-Visual-Studio/wiki/Acrylic-menus)
