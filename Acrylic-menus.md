@@ -1,0 +1,3 @@
+This page is about the **Acrylic menus** option found on the **General** page of Mica Visual Studio's settings. For a behind the scenes, see [Inner workings - Popups](https://github.com/Tech5G5G/Mica-Visual-Studio/wiki/Inner-workings#popups).
+
+The **Acrylic menus** option controls whether the feature of the same name is enabled, namely adding or removing an [acrylic](https://github.com/Tech5G5G/Mica-Visual-Studio/wiki/Backdrop#acrylic) backdrop to menus and popups. If a color theme is in use, the acrylic is slightly tinted with the previous background of the menu. When acrylic is unavailable (e.g. energy saver is on), the backdrop will fallback to the previous color of the menu.
